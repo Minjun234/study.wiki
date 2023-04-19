@@ -17,5 +17,7 @@ Welcome to the study wiki!
   * 용어 2-1
 # 문서링크
 [TEST](http://github.com/Minjun234/study)
+
 [미생성 문서1](http://github.com/Minjun234/study/wiki/미생성)
+
 [[미생성 문서2]]
